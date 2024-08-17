@@ -1,6 +1,6 @@
 ### Simulator
 
-* The simulator is `ARM Fast Models FVP (Fixed-Virtual-Platform)` SystemC simulator `FVP_Base_RevC-2xAEMvA`
+* The simulator is `ARM Fast Models FVP (Fixed-Virtual-Platform)` SystemC simulator based `FVP_Base_RevC-2xAEMvA`
 * ARM Fast Models also has `ARM Fast Model Foundation` simulators which are a simplified version of the FVPs and may not contain the latest Arm architecture features
 * It can be downloaded from [`ARM Fast Models FVP` (Fixed-Virtual-Platform) SystemC simulator](https://developer.arm.com/Tools%20and%20Software/Fixed%20Virtual%20Platforms)
 * Details of this Model is here https://developer.arm.com/documentation/100966/1126/Base-Platform-FVPs/FVP-Base-RevC-2xAEMvA
@@ -11,11 +11,11 @@
   * `SME` to check
   * 
 
-|Number|Item|Description|Status|
-|---|---|---|---|
-|1|copying verdi3 and vcsmx|required SV|done 👍 |
-|2|vcs/simv doesn't work on GNR|vcs/simv requires linking against older version of glibc than present on GNR. See comments below 👇 |todo ⚠️ |
-|3|disk partitioning|see comments below 👇|todo ⚠️ |
+|Number|IP|Description|
+|---|---|---|
+|1|`SVE`|`ARMv8.2-A`|
+|2|`SVE2`|`ARMv9-A`|
+|3|`SME`|to check|
 
 ### BSP
 
