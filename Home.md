@@ -7,10 +7,9 @@
   * **Supports CPU from ARMv8.A through ARMv9.5-A**
   * The ARM IPs the Model has is here https://developer.arm.com/documentation/100966/1126/Base-Platform-FVPs/FVP-Base-RevC-2xAEMvA
   * The CPU component of the Model is described here https://developer.arm.com/documentation/100964/1126/Fast-Models-components/Core-components/AEMvACT
-  * Has annotation `Full Support'
+  * Has annotation **Full Support**
 
 ![image](https://github.com/user-attachments/assets/e0228bac-bc17-442e-8ce9-235503ae8c98)
-
 
 |No|IP|Arch|FVP model option|
 |---|---|---|---|
