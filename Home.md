@@ -11,11 +11,11 @@
   * `SME` to check
   * 
 
-|Number|IP|Description|
-|---|---|---|
-|1|`SVE`|`ARMv8.2-A`|
-|2|`SVE2`|`ARMv9-A`|
-|3|`SME`|to check|
+|No|IP|Arch|Sim option|
+|---|---|---|---|
+|1|`SVE`|`ARMv8.2-A`||
+|2|`SVE2`|`ARMv9-A`||
+|3|`SME`|to check||
 
 ### BSP
 
