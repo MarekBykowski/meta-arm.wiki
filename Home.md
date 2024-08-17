@@ -4,12 +4,8 @@
 * ARM Fast Models also has `ARM Fast Model Foundation` simulators which are a simplified version of the FVPs and may not contain the latest Arm architecture features
 * It can be downloaded from [`ARM Fast Models FVP` (Fixed-Virtual-Platform) SystemC simulator](https://developer.arm.com/Tools%20and%20Software/Fixed%20Virtual%20Platforms)
 * Details of this Model is here https://developer.arm.com/documentation/100966/1126/Base-Platform-FVPs/FVP-Base-RevC-2xAEMvA
-  * The model supports CPUs from ARMv8.A through ARMv9-5-A
-  * SVE/SVE2/SME are part of the CPU architecture, and not for example of other IPs of ARM the model supports
-  * `SVE` is added to `ARMv8.2-A`
-  * `SVE2` `ARMv9-A`
-  * `SME` to check
-  * 
+* **The model supports CPU from ARMv8.A through ARMv9-5-A**
+
 
 |No|IP|Arch|FVP model option|
 |---|---|---|---|
