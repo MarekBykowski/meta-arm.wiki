@@ -3,7 +3,7 @@
 * The simulator is `ARM Fast Models FVP (Fixed-Virtual-Platform)` SystemC simulator based `FVP_Base_RevC-2xAEMvA`
   * ARM Fast Models also has `ARM Fast Model Foundation` simulators which are a simplified version of the FVPs and may not contain the latest Arm architecture features
 * It can be downloaded from [`ARM Fast Models FVP` (Fixed-Virtual-Platform) SystemC simulator](https://developer.arm.com/Tools%20and%20Software/Fixed%20Virtual%20Platforms)
-* Deatisl of the Model
+* Details of the Model
   * **Supports CPU from ARMv8.A through ARMv9.5-A**
   * The ARM IPs the Model has is here https://developer.arm.com/documentation/100966/1126/Base-Platform-FVPs/FVP-Base-RevC-2xAEMvA
   * The CPU component of the Model is described here https://developer.arm.com/documentation/100964/1126/Fast-Models-components/Core-components/AEMvACT
