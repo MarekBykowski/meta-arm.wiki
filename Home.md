@@ -2,7 +2,7 @@
 
 * `FVP_Base_RevC-2xAEMvA` based on `ARM Fast Models FVP (Fixed-Virtual-Platform)` `SystemC` simulator
   * ARM Fast Models also has `Foundation` models in contrast to FVP but these are a simplified version and may not contain the latest Arm architecture features. _What they are for?... Do not know.. are free... so maybe for it..._
-* We are lucky, it is free, FVPs are typically not free. We paid for a license of 100+ FVps along with DStream about 10K PLN for 2x years
+* We are lucky, it is free, FVPs are typically not free. We paid for a license of 100+ `FVPs` along with DStream about 10K PLN for 2x years
 * It can be downloaded from [`ARM Fast Models FVP` (Fixed-Virtual-Platform) SystemC simulator](https://developer.arm.com/Tools%20and%20Software/Fixed%20Virtual%20Platforms)
 * Details of the Model
   * **Supports CPU from ARMv8.A through ARMv9.5-A**
