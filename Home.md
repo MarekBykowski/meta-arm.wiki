@@ -11,7 +11,8 @@
 
 ![image](https://github.com/user-attachments/assets/e0228bac-bc17-442e-8ce9-235503ae8c98)
 
-* SVE details:  
+* `SVE`/`SVE2`/`SME` support:
+
 |No|IP|Arch|FVP model option|
 |---|---|---|---|
 |1|`SVE`|`ARMv8.2-A`||
