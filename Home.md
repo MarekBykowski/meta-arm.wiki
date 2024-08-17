@@ -11,6 +11,24 @@
 
 ### Running it all
 
+I put a script running it all together.
+
+```
+cat << 'EOF' >> run.sh
+#!/bin/bash                                                                     
+                                                                                
+pathadd() {                                                                     
+    if [ -d "$1" ] && [[ ":$PATH:" != *":$1:"* ]]; then                         
+        PATH="${PATH:+"$PATH:"}$1"                                              
+    fi                                                                          
+}                                                                               
+pathadd /home/xxbykowm/Downloads/Base_RevC_AEM/Base_RevC_AEMvA_pkg/models/Linux64_GCC-9.3
+echo $PATH                                                                      
+../../meta-arm/scripts/runfvp --verbose ./tmp/deploy/images/fvp-base/core-image-base-fvp-base.fvpconf
+
+EOF
+```
+
 
 
 ### References
