@@ -1,7 +1,7 @@
 ### Simulator
 
-* The simulator is `ARM Fast Models FVP (Fixed-Virtual-Platform)` SystemC simulator based `FVP_Base_RevC-2xAEMvA`
-  * ARM Fast Models also has `ARM Fast Model Foundation` simulators which are a simplified version of the FVPs and may not contain the latest Arm architecture features
+* `FVP_Base_RevC-2xAEMvA` based on `ARM Fast Models FVP (Fixed-Virtual-Platform)` SystemC simulator
+  * ARM Fast Models also has `Foundation` models in contrast to FVP but these are a simplified version and may not contain the latest Arm architecture features. _What they are for?... Do not know.. are free... so maybe for it..._
 * It can be downloaded from [`ARM Fast Models FVP` (Fixed-Virtual-Platform) SystemC simulator](https://developer.arm.com/Tools%20and%20Software/Fixed%20Virtual%20Platforms)
 * Details of the Model
   * **Supports CPU from ARMv8.A through ARMv9.5-A**
