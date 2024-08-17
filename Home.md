@@ -11,7 +11,7 @@
   * `SME` to check
   * 
 
-|No|IP|Arch|Sim option|
+|No|IP|Arch|FVP model option|
 |---|---|---|---|
 |1|`SVE`|`ARMv8.2-A`||
 |2|`SVE2`|`ARMv9-A`||
