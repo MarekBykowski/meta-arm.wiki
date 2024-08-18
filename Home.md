@@ -72,7 +72,6 @@ pathadd() {
 pathadd /home/xxbykowm/Downloads/Base_RevC_AEM/Base_RevC_AEMvA_pkg/models/Linux64_GCC-9.3
 echo $PATH                                                                      
 ../../meta-arm/scripts/runfvp --verbose ./tmp/deploy/images/fvp-base/core-image-base-fvp-base.fvpconf
-
 EOF
 chmod +x ./run.sh 
 ./run.sh
