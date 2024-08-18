@@ -36,7 +36,7 @@ git clone -b scarthgap-armv9 git@github.com:MarekBykowski/meta-arm.git
 git clone -b scarthgap git://git.yoctoproject.org/poky
 ```
 
-`meta-arm=bsp` layer from `meta-arm` repo doesn't seem supporting yet `fvp-base` Armv9 hence I created `scarthgap-armv9` where I'm planning on adding that support in.
+`meta-arm=bsp` layer from `meta-arm` repo doesn't seem supporting yet `fvp-base` in `ARMv9` hence I created a branch `scarthgap-armv9` where I'm planning on adding that support in.
 
 ### Running it all
 
