@@ -59,6 +59,7 @@ bitbake core-image-base
 ### Running it all
 
 I put a script running it all together.
+Make sure you haven't chnaged the dir. You should be in the `build` dir.
 
 ```
 cat << 'EOF' >> run.sh
@@ -74,6 +75,11 @@ echo $PATH
 ../../meta-arm/scripts/runfvp --verbose ./tmp/deploy/images/fvp-base/core-image-base-fvp-base.fvpconf
 EOF
 chmod +x ./run.sh 
+./run.sh
+```
+
+To re-run it run just
+```
 ./run.sh
 ```
 
