@@ -85,7 +85,15 @@ To re-run it run just
 
 This is how the script run the model
 ```
-DEBUG: Constructed FVP call: FVP_Base_RevC-2xAEMvA --parameter bp.ve_sysregs.exit_on_shutdown=1 --parameter bp.virtio_net.enabled=1 --parameter bp.virtio_net.hostbridge.userNetworking=1 --pa rameter bp.virtio_net.hostbridge.userNetPorts=2222=22 --parameter bp.virtio_rng.enabled=1 --parameter cache_state_modelled=0 --parameter cluster0.check_memory_attributes=0 --parameter cluste r1.check_memory_attributes=0 --parameter cluster0.stage12_tlb_size=1024 --parameter cluster1.stage12_tlb_size=1024 --parameter bp.secureflashloader.fname=bl1-fvp.bin --parameter bp.flashload er0.fname=fip-fvp.bin --parameter bp.virtioblockdevice.image_path=core-image-base-fvp-base-20240817021501.wic --parameter cluster0.has_arm_v8-9=1 --parameter cluster1.has_arm_v8-9=1 --parame ter cluster0.has_sve=1 --parameter cluster1.has_sve=1 --parameter cluster0.sve.has_sve2=1 --parameter cluster1.sve.has_sve2=1 --parameter bp.secure_memory=1 --parameter 'bp.terminal_0.termin al_command=tmux new-window -n "%title" "telnet localhost %port"' --parameter bp.terminal_1.start_telnet=0 --parameter bp.terminal_2.start_telnet=0 --parameter bp.terminal_3.start_telnet=0
+DEBUG: Constructed FVP call: FVP_Base_RevC-2xAEMvA --parameter bp.ve_sysregs.exit_on_shutdown=1 --parameter bp.virtio_net.enabled=1
+--parameter bp.virtio_net.hostbridge.userNetworking=1 --pa rameter bp.virtio_net.hostbridge.userNetPorts=2222=22 --parameter bp.virtio_rng.enabled=1
+--parameter cache_state_modelled=0 --parameter cluster0.check_memory_attributes=0 --parameter cluste r1.check_memory_attributes=0
+--parameter cluster0.stage12_tlb_size=1024 --parameter cluster1.stage12_tlb_size=1024 --parameter bp.secureflashloader.fname=bl1-fvp.bin
+--parameter bp.flashload er0.fname=fip-fvp.bin --parameter bp.virtioblockdevice.image_path=core-image-base-fvp-base-20240817021501.wic
+--parameter cluster0.has_arm_v8-9=1 --parameter cluster1.has_arm_v8-9=1 --parame ter cluster0.has_sve=1 --parameter cluster1.has_sve=1
+--parameter cluster0.sve.has_sve2=1 --parameter cluster1.sve.has_sve2=1 --parameter bp.secure_memory=1
+--parameter 'bp.terminal_0.termin al_command=tmux new-window -n "%title" "telnet localhost %port"' --parameter bp.terminal_1.start_telnet=0
+--parameter bp.terminal_2.start_telnet=0 --parameter bp.terminal_3.start_telnet=0
 ```
 
 ### References
