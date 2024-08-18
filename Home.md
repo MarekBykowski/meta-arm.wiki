@@ -83,7 +83,7 @@ To re-run it run just
 ./run.sh
 ```
 
-This is how the script runs the model
+This is how the script `run.sh` runs the model
 ```
 DEBUG: Constructed FVP call: FVP_Base_RevC-2xAEMvA --parameter bp.ve_sysregs.exit_on_shutdown=1 --parameter bp.virtio_net.enabled=1
 --parameter bp.virtio_net.hostbridge.userNetworking=1 --pa rameter bp.virtio_net.hostbridge.userNetPorts=2222=22 --parameter bp.virtio_rng.enabled=1
