@@ -37,17 +37,17 @@ git clone -b scarthgap-armv9 git@github.com:MarekBykowski/meta-arm.git
 git clone -b scarthgap git://git.yoctoproject.org/poky
 ```
 
-Go to poky and run
+Go to `poky` and run
 ```
 source oe-init-build-env
 ```
 
-You need to add meta-arm-bspo layer to the poky now
+You need to add `meta-arm-bsp` layer to the `poky` now
 
 ![image](https://github.com/user-attachments/assets/e5ddf747-4ffa-4603-8816-7e3c3cfe2dd2)
 
 
-Then build
+Then build for fvp platform
 ```
 export MACHINE="fvp-base"
 export INHERIT += "fvpboot"
