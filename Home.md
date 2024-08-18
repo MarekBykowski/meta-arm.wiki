@@ -37,10 +37,21 @@ git clone -b scarthgap-armv9 git@github.com:MarekBykowski/meta-arm.git
 git clone -b scarthgap git://git.yoctoproject.org/poky
 ```
 
+Go to poky and run
+```
+source oe-init-build-env
+```
+
+You need to add meta-arm-bspo layer to the poky now
+
+![image](https://github.com/user-attachments/assets/e5ddf747-4ffa-4603-8816-7e3c3cfe2dd2)
+
+
 Then build
 ```
 export MACHINE="fvp-base"
 export INHERIT += "fvpboot"
+bitbake core-image-base
 ```
 
 The `meta-arm-bsp` layer from the `meta-arm` repo by default suppors the `fvp-base` of `ARMv8.5-A`. And doesn't `ARMv9`. I created threfore a branch `scarthgap-armv9` in here to add that support in.
@@ -64,8 +75,6 @@ echo $PATH
 
 EOF
 ```
-
-
 
 ### References
 
