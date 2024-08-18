@@ -85,7 +85,7 @@ To re-run it run just
 
 This is how the script `run.sh` runs the model
 ```
-DEBUG: Constructed FVP call: FVP_Base_RevC-2xAEMvA --parameter bp.ve_sysregs.exit_on_shutdown=1 --parameter bp.virtio_net.enabled=1
+FVP_Base_RevC-2xAEMvA --parameter bp.ve_sysregs.exit_on_shutdown=1 --parameter bp.virtio_net.enabled=1
 --parameter bp.virtio_net.hostbridge.userNetworking=1 --pa rameter bp.virtio_net.hostbridge.userNetPorts=2222=22 --parameter bp.virtio_rng.enabled=1
 --parameter cache_state_modelled=0 --parameter cluster0.check_memory_attributes=0 --parameter cluste r1.check_memory_attributes=0
 --parameter cluster0.stage12_tlb_size=1024 --parameter cluster1.stage12_tlb_size=1024 --parameter bp.secureflashloader.fname=bl1-fvp.bin
