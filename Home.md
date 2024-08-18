@@ -12,14 +12,18 @@
 
 ![image](https://github.com/user-attachments/assets/e0228bac-bc17-442e-8ce9-235503ae8c98)
 
-* `SVE`/`SVE2`/`SME`/`SME2` support:
+* `SVE`/`SVE2`/`SME`/`SME2` and deriviaties support:
 
 |No|IP|Arch|Model param|
 |---|---|---|---|
 |1|`SVE`|`ARMv8.2-A`|`has_sve`|
 |2|`SVE2`|`ARMv9-A`|`sve.has_sve2`|
 |3|`SME`|to check|`sve.has_sme`|
-|3|`SME2`|to check|`sve.has_sme2`|
+|4|`SME2`|to check|`sve.has_sme2`|
+|5|`SVE2_AES`|to check|`sve.has_sve2_aes`|
+|6|`SVE2_AES`|to check|`sve.has_sve2_aes`|
+|7|`SVE2_AES`|to check|`sve.has_sve2_aes`|
+
 
 ### BSP
 
