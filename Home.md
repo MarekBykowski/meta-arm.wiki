@@ -22,8 +22,7 @@
 |4|`SME2`|to check|`sve.has_sme2`|
 |5|`SVE2_AES`|to check|`sve.has_sve2_aes`|
 |6|`SVE_B16B16`|to check|`sve.has_b16b16`|
-|7|` SVE BFloat16`|to check|`sve.has_sve_bf16`|
-
+|7|`SVE BFloat16`|to check|`sve.has_sve_bf16`|
 
 ### BSP
 
