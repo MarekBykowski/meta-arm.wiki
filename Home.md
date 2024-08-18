@@ -74,6 +74,8 @@ echo $PATH
 ../../meta-arm/scripts/runfvp --verbose ./tmp/deploy/images/fvp-base/core-image-base-fvp-base.fvpconf
 
 EOF
+chmod +x ./run.sh 
+./run.sh
 ```
 
 ### References
