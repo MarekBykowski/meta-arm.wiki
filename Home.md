@@ -14,9 +14,9 @@
 
 * `SVE`/`SVE2`/`SME` support:
 
-|No|IP|Arch|FVP model option|
+|No|IP|Arch|Model option|
 |---|---|---|---|
-|1|`SVE`|`ARMv8.2-A`||
+|1|`SVE`|`ARMv8.2-A`|`has_sve`|
 |2|`SVE2`|`ARMv9-A`||
 |3|`SME`|to check||
 
