@@ -12,7 +12,7 @@
 
 ![image](https://github.com/user-attachments/assets/e0228bac-bc17-442e-8ce9-235503ae8c98)
 
-* `SVE`/`SVE2`/`SME` support:
+* `SVE`/`SVE2`/`SME`/`SME2` support:
 
 |No|IP|Arch|Model param|
 |---|---|---|---|
