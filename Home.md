@@ -14,11 +14,12 @@
 
 * `SVE`/`SVE2`/`SME` support:
 
-|No|IP|Arch|Model option|
+|No|IP|Arch|Model param|
 |---|---|---|---|
 |1|`SVE`|`ARMv8.2-A`|`has_sve`|
-|2|`SVE2`|`ARMv9-A`||
-|3|`SME`|to check||
+|2|`SVE2`|`ARMv9-A`|`sve.has_sve2`|
+|3|`SME`|to check|`sve.has_sme`|
+|3|`SME2`|to check|`sve.has_sme2`|
 
 ### BSP
 
