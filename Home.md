@@ -39,7 +39,19 @@ git clone -b scarthgap-armv9 git@github.com:MarekBykowski/meta-arm.git
 git clone -b scarthgap git://git.yoctoproject.org/poky
 ```
 
-The `meta-arm-bsp` layer from the `meta-arm` repo by default suppors the `fvp-base` of `ARMv8.5-A` and doesn't `ARMv9`. Therefore I created a branch `scarthgap-armv9` in here to add that support in.
+Works for any ARMv8-{0 through 9} but firmware fails booting ARMv9.
+
+```
+NOTICE:  Booting Trusted Firmware
+NOTICE:  BL1: v2.10.4(release):lts-v2.10.4-dirty
+NOTICE:  BL1: Built : 16:23:33, Apr 26 2024
+NOTICE:  BL1: Booting BL2
+**ERROR**:   EL1 supports AArch64-only. Please set build flag CTX_INCLUDE_AARCH32_REGS = 0
+```
+
+The `meta-arm-bsp` layer from the `meta-arm` repo by default supports the `fvp-base` of `ARMv8.5-A` and doesn't `ARMv9`. Therefore I created a branch `scarthgap-armv9` in here to add that support in.
+
+
 
 Go to `poky` and run
 ```
