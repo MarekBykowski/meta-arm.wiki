@@ -37,14 +37,13 @@ git clone -b scarthgap-armv9 git@github.com:MarekBykowski/meta-arm.git
 git clone -b scarthgap git://git.yoctoproject.org/poky
 ```
 
-The `meta-arm-bsp` layer from the `meta-arm` repo by default suppors the `fvp-base` of `ARMv8.5-A`. And doesn't `ARMv9`. I created threfore a branch `scarthgap-armv9` in here to add that support in.
+The `meta-arm-bsp` layer from the `meta-arm` repo by default suppors the `fvp-base` of `ARMv8.5-A` and doesn't `ARMv9`. Therefore I created a branch `scarthgap-armv9` in here to add that support in.
 
 Go to `poky` and run
 ```
 source oe-init-build-env
 ```
-
-You need to add `meta-arm-bsp` layer to the `poky` now
+After sourcing you need to add `meta-arm-bsp` layer to the `poky` now
 
 ![image](https://github.com/user-attachments/assets/e5ddf747-4ffa-4603-8816-7e3c3cfe2dd2)
 
@@ -58,8 +57,8 @@ bitbake core-image-base
 
 ### Running it all
 
-I put a script running it all together.
-Make sure you haven't chnaged the dir. You should be in the `build` dir.
+I put a script that runs it all together. Make sure you haven't chnaged the dir. You should be in the `build` dir.
+Also note where the FVP model binary is `/home/xxbykowm/Downloads/Base_RevC_AEM/Base_RevC_AEMvA_pkg/models/Linux64_GCC-9.3`
 
 ```
 cat << 'EOF' >> run.sh
@@ -78,7 +77,7 @@ chmod +x ./run.sh
 ./run.sh
 ```
 
-To re-run it run just
+To re-run it just
 ```
 ./run.sh
 ```
