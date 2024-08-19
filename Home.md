@@ -30,6 +30,8 @@
 * BSP/SW components are `bl1 (ROM bootloader)`, `bl2 (SPL U-Boot)`, `bl3-1 (Secure Monitor)`, `bl3-3 (U-Boot)`, `Linux Kernel`, `device-tree`, and `rootfs`.
 * They are built through `Yocto`, `Poky` distro
 
+![image](https://github.com/user-attachments/assets/4166d75a-02e1-4e59-b672-290171e5688d)
+
 ### Cloning and building
 
 ```
