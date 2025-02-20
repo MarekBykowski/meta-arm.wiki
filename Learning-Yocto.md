@@ -14,7 +14,7 @@ eSDK may need `nativesdk` recipes (aka packages). Each recipe can be created a `
 ```
 BBCLASSEXTEND = "nativesdk"
 ```
-So that typically do not `find` for `nativesdk*myrecipe*.bb` as you may not find it. However `Yocto` offers creation ONLY the `native` recipes with `nativesdk-myrecipe.bb` inherits the `nativesdk class` `BBCLASSEXTEND = "nativesdk"`
+So that typically do not do `find` for `nativesdk*myrecipe*.bb` as you may not find it. However `Yocto` offers creation ONLY the `native` recipes with `nativesdk-myrecipe.bb` inherits the `nativesdk class` `BBCLASSEXTEND = "nativesdk"`
 ```
 
 ## Backup builder
